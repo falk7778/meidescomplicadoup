@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1912">
+  <title>Venda Mais como MEI | MEI Descomplicado</title>
+  <meta name="description" content="Um kit prático de 7 dias para organizar suas vendas, atrair clientes e crescer como MEI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b1912; --bg2:#10231a; --panel:#14291f; --green:#38bd8a;
+      --green2:#2ca979; --yellow:#f5b82e; --cream:#f5f5ee;
+      --muted:#aab8ae; --line:rgba(220,239,225,.14); --pink:#ff9b9b;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    .hero{position:relative;overflow:hidden;padding:34px 0 70px;text-align:center}
+    .hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(2px);z-index:0;pointer-events:none}
+    .hero:before{width:420px;height:420px;background:rgba(40,153,105,.10);top:-220px;left:-180px}
+    .hero:after{width:500px;height:500px;background:rgba(245,184,46,.06);right:-270px;top:120px}
+    .hero .wrap{position:relative;z-index:1}
+    .notice{display:inline-flex;align-items:center;gap:9px;background:var(--yellow);color:#1b2419;
+      border-radius:99px;padding:10px 18px;font-size:14px;font-weight:800;box-shadow:0 8px 28px #0003}
+    .notice .dot{width:8px;height:8px;background:#17251b;border-radius:50%;box-shadow:0 0 0 4px #17251b22}
+    h1{font:clamp(38px,6vw,66px)/1.04 "DM Serif Display",Georgia,serif;letter-spacing:-1.1px;
+      max-width:850px;margin:27px auto 20px;color:#f5f5ef}
+    h1 em{font-style:normal;color:var(--green)}
+    .lead{max-width:780px;margin:0 auto;color:#b6c2b9;font-size:clamp(16px,2vw,20px);line-height:1.65}
+    .lead strong{color:#f3f5ef}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center;max-width:850px;margin:54px auto 0;text-align:left}
+    .mock-area{min-height:310px;display:flex;align-items:center;justify-content:center;position:relative}
+    .book{width:230px;min-height:285px;background:var(--green);color:#09271b;border:4px solid var(--yellow);
+      border-radius:22px 22px 16px 16px;transform:rotate(-6deg);padding:26px 22px;box-shadow:0 22px 45px #0006;position:relative;z-index:2}
+    .book:after{content:"";position:absolute;inset:7px -8px -9px 7px;border:1px solid #f5b82e88;border-radius:18px;z-index:-1}
+    .book small{font-weight:800;letter-spacing:1.5px;font-size:11px}
+    .book h2{font:38px/.99 "DM Serif Display",Georgia,serif;margin:16px 0 20px}
+    .book .days{display:inline-block;background:var(--yellow);padding:8px 25px;border-radius:30px;font-weight:800}
+    .book .brand{display:block;margin-top:25px;font-size:12px;opacity:.8}
+    .chat{position:absolute;right:-5px;width:220px;z-index:3}
+    .bubble{background:#172a20;border:1px solid #ffffff18;padding:13px 16px;border-radius:16px;margin:8px 0;font-size:13px;box-shadow:0 10px 25px #0003}
+    .bubble b{display:block;font-size:14px;margin-bottom:3px}
+    .bubble.answer{background:var(--green);color:#09271b;border:0;margin-left:-18px;font-weight:700}
+    .bubble.answer b{font-size:13px}
+    .bubble.yellow{background:var(--yellow);color:#1c261c;border:0;text-align:center;font-weight:800}
+    .offer-copy{padding:10px 0}
+    .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--green);font-weight:800}
+    .offer-copy h3{font:32px/1.12 "DM Serif Display",Georgia,serif;margin:12px 0}
+    .offer-copy p{color:var(--muted);line-height:1.7;font-size:15px}
+    .checklist{list-style:none;padding:0;margin:22px 0}
+    .checklist li{display:flex;gap:10px;margin:12px 0;color:#e4ece5;font-size:14px;line-height:1.5}
+    .check{color:var(--green);font-weight:900}
+    .btn{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--yellow);color:#172217;
+      padding:17px 22px;border-radius:12px;font-weight:900;font-size:16px;text-align:center;
+      box-shadow:0 9px 0 #b77e16,0 16px 30px #0004;transition:.18s transform,.18s box-shadow}
+    .btn:hover{transform:translateY(3px);box-shadow:0 6px 0 #b77e16,0 12px 24px #0004}
+    .safe{font-size:11px;color:#87968c;text-align:center;margin-top:14px}
+    .urgency{border:1px dashed #ef9c9c;border-radius:16px;padding:20px 24px;margin:6px auto 0;max-width:900px;
+      display:flex;align-items:center;justify-content:space-between;gap:20px;background:#ff9b9b08}
+    .urgency strong{display:block;color:#ffd0c9;font-size:15px;margin-bottom:5px}
+    .urgency span{font-size:13px;color:#aebbb2;line-height:1.5}
+    .urgency .mini{white-space:nowrap;color:var(--yellow);font-weight:800;font-size:13px}
+    section{padding:72px 0}
+    .section-kicker{text-align:center;color:var(--green);font-weight:800;font-size:12px;letter-spacing:1.7px;text-transform:uppercase}
+    .section-title{text-align:center;font:clamp(30px,4vw,44px)/1.12 "DM Serif Display",Georgia,serif;margin:12px auto 14px;max-width:760px}
+    .section-sub{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 34px;line-height:1.65}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .card{background:linear-gradient(145deg,#152b20,#102219);border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card .num{color:var(--yellow);font-weight:900;font-size:12px;letter-spacing:1px}
+    .card h3{font-size:17px;margin:9px 0 8px}
+    .card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+    .included{background:#102219;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .included-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:850px;margin:auto}
+    .included-item{display:flex;gap:13px;padding:18px;background:#14291f;border:1px solid var(--line);border-radius:13px}
+    .included-item .icon{width:34px;height:34px;flex:none;border-radius:10px;background:#38bd8a1b;color:var(--green);
+      display:grid;place-items:center;font-weight:900}
+    .included-item b{display:block;margin:1px 0 5px;font-size:14px}
+    .included-item span{color:var(--muted);font-size:13px;line-height:1.5}
+    .price-panel{max-width:720px;margin:auto;text-align:center;border:1px solid #f5b82e66;
+      border-radius:20px;padding:32px;background:linear-gradient(145deg,#193526,#102219);box-shadow:0 20px 60px #0003}
+    .price-panel .tag{display:inline-block;background:#f5b82e;color:#172217;padding:7px 13px;border-radius:99px;font-size:11px;font-weight:900}
+    .price-panel h3{font:34px "DM Serif Display",Georgia,serif;margin:17px 0 7px}
+    .price-panel p{color:var(--muted);font-size:14px;line-height:1.6}
+    .price{font-size:34px;font-weight:900;color:var(--yellow);margin:18px 0}
+    .price small{font-size:13px;color:var(--muted);font-weight:500}
+    .faq{max-width:760px;margin:auto}
+    details{background:#14291f;border:1px solid var(--line);border-radius:12px;padding:17px 19px;margin:10px 0}
+    summary{cursor:pointer;font-weight:700;font-size:14px}
+    details p{color:var(--muted);font-size:14px;line-height:1.65;margin:12px 0 0}
+    footer{border-top:1px solid var(--line);padding:30px 0 42px;text-align:center;color:#829188;font-size:12px;line-height:1.7}
+    .footer-brand{color:var(--green);font-weight:900;letter-spacing:1px}
+    .sticky{display:none}
+    @media(max-width:760px){
+      .hero{padding-top:25px}.hero-grid{grid-template-columns:1fr;gap:8px;margin-top:30px}
+      .mock-area{min-height:290px;max-width:440px;width:100%;margin:auto}
+      .book{width:200px;min-height:255px;padding:22px 18px}.book h2{font-size:34px}
+      .chat{right:0;width:190px}.bubble{font-size:11px;padding:11px 12px}
+      .offer-copy{text-align:center}.checklist{text-align:left;max-width:400px;margin:20px auto}
+      .urgency{align-items:flex-start;flex-direction:column}.urgency .mini{white-space:normal}
+      .cards{grid-template-columns:1fr 1fr}.included-grid{grid-template-columns:1fr}
+      section{padding:55px 0}
+    }
+    @media(max-width:480px){
+      .wrap{width:min(100% - 30px,1080px)}h1{font-size:39px}
+      .notice{font-size:12px;padding:9px 13px}.lead{font-size:15px}
+      .mock-area{transform:scale(.92);margin:-8px auto}
+      .cards{grid-template-columns:1fr}
+      .price-panel{padding:25px 18px}
+      .sticky{display:block;position:fixed;bottom:0;left:0;right:0;padding:12px 15px;background:#0b1912ee;
+        border-top:1px solid var(--line);z-index:20;backdrop-filter:blur(10px)}
+      .sticky .btn{padding:14px;font-size:14px}
+      body{padding-bottom:78px}
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="notice"><span class="dot"></span> Seu pedido foi confirmado. Falta 1 passo.</div>
+      <h1>Agora que você entendeu o novo teto, <em>aprenda a vender mais</em> dentro dele.</h1>
+      <p class="lead">O teto do MEI sobe para R$ 110 mil em 2027. Mas teto maior não enche a agenda sozinho. O <strong>Venda Mais como MEI</strong> é um kit de 7 dias para você começar a aplicar hoje.</p>
+
+      <div class="hero-grid">
+        <div class="mock-area" aria-label="Apresentação ilustrativa do kit Venda Mais como MEI">
+          <div class="book">
+            <small>KIT DE VENDAS</small>
+            <h2>Venda<br>Mais<br>como MEI</h2>
+            <span class="days">7 dias</span>
+            <span class="brand">MEI Descomplicado</span>
+          </div>
+          <div class="chat">
+            <div class="bubble"><b>Oi! Quanto custa?</b>cliente</div>
+            <div class="bubble answer">Começa em R$ [valor]. Quer um orçamento sem compromisso?</div>
+            <div class="bubble"><b>Quero sim, pode mandar!</b></div>
+            <div class="bubble yellow">20 mensagens prontas</div>
+          </div>
+        </div>
+        <div class="offer-copy">
+          <div class="eyebrow">Um plano simples para sair da intenção</div>
+          <h3>Chega de depender da sorte para conseguir clientes.</h3>
+          <p>Tenha um roteiro para organizar sua vitrine, reativar compradores, pedir indicações, apresentar seu trabalho a empresas e calcular seus preços com mais clareza.</p>
+          <ul class="checklist">
+            <li><span class="check">✓</span><span>Plano prático com uma tarefa por dia durante 7 dias.</span></li>
+            <li><span class="check">✓</span><span>20 mensagens prontas para adaptar e enviar pelo WhatsApp.</span></li>
+            <li><span class="check">✓</span><span>Orientação para vender para empresas e montar propostas.</span></li>
+            <li><span class="check">✓</span><span>Fórmula de preço mínimo e acompanhamento do faturamento.</span></li>
+          </ul>
+          <a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">QUERO COMEÇAR A VENDER MAIS <span>→</span></a>
+          <div class="safe">Acesso digital • Material em PDF • Comece no seu ritmo</div>
+        </div>
+      </div>
+
+      <div class="urgency">
+        <div><strong>Não deixe para organizar suas vendas só quando o movimento cair.</strong>
+          <span>Quanto antes você estruturar sua abordagem, catálogo e acompanhamento, antes poderá colocar o plano em prática.</span></div>
+        <div class="mini">Seu próximo passo começa agora ↗</div>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="section-kicker">Seu roteiro de 7 dias</div>
+      <h2 class="section-title">Pequenas ações. Mais organização para vender.</h2>
+      <p class="section-sub">Você não precisa mudar tudo de uma vez. O kit divide o processo em tarefas curtas, de aproximadamente 20 a 40 minutos.</p>
+      <div class="cards">
+        <article class="card"><div class="num">DIA 01</div><h3>Arrume sua vitrine</h3><p>Deixe seu WhatsApp Business profissional e explique com clareza o que você oferece.</p></article>
+        <article class="card"><div class="num">DIA 02</div><h3>Monte seu catálogo</h3><p>Apresente seus 5 principais produtos ou serviços com preço e fotos.</p></article>
+        <article class="card"><div class="num">DIA 03</div><h3>Reative clientes</h3><p>Retome contato com pessoas que já compraram e conhecem seu trabalho.</p></article>
+        <article class="card"><div class="num">DIA 04</div><h3>Peça indicações</h3><p>Transforme a satisfação de bons clientes em novas oportunidades.</p></article>
+        <article class="card"><div class="num">DIA 05</div><h3>Conquiste empresas</h3><p>Aprenda a abordar negócios da sua região com uma proposta objetiva.</p></article>
+        <article class="card"><div class="num">DIA 06 + 07</div><h3>Ajuste e acompanhe</h3><p>Calcule seu preço mínimo, faça follow-up e organize os resultados da semana.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="included">
+    <div class="wrap">
+      <div class="section-kicker">O que vem no material</div>
+      <h2 class="section-title">Tudo organizado para você colocar em prática.</h2>
+      <p class="section-sub">Um material direto ao ponto para consultar enquanto trabalha no seu negócio.</p>
+      <div class="included-grid">
+        <div class="included-item"><div class="icon">20</div><div><b>Mensagens prontas para WhatsApp</b><span>Primeiro contato, preço, follow-up, clientes antigos, indicações, pós-venda e cobrança.</span></div></div>
+        <div class="included-item"><div class="icon">7d</div><div><b>Plano de ação em 7 dias</b><span>Uma sequência simples para você executar sem se perder em tarefas.</span></div></div>
+        <div class="included-item"><div class="icon">R$</div><div><b>Preço e margem</b><span>Entenda os custos por venda e calcule um preço mínimo de referência.</span></div></div>
+        <div class="included-item"><div class="icon">B2B</div><div><b>Como vender para empresas</b><span>Organize sua apresentação, proposta comercial e rotina de atendimento.</span></div></div>
+        <div class="included-item"><div class="icon">%</div><div><b>Controle do faturamento</b><span>Acompanhe o acumulado do ano e mantenha uma meta de segurança.</span></div></div>
+        <div class="included-item"><div class="icon">✓</div><div><b>Checklists de execução</b><span>Saiba o que fazer em cada etapa e registre seu progresso.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta">
+    <div class="wrap">
+      <div class="price-panel">
+        <span class="tag">SEU PRÓXIMO PASSO</span>
+        <h3>Venda Mais como MEI</h3>
+        <p>Kit de vendas em 7 dias • Material digital em PDF</p>
+        <div class="price">R$ 27,90 <small>/ pagamento único</small></div>
+        <p>Comece a organizar suas ações de venda hoje e avance uma tarefa de cada vez.</p>
+        <a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">SIM, QUERO MEU KIT AGORA →</a>
+        <div class="safe">MEI Descomplicado • Acesso digital após a confirmação do pagamento</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-kicker">Dúvidas frequentes</div>
+      <h2 class="section-title">Antes de dar o próximo passo</h2>
+      <div class="faq">
+        <details><summary>Preciso ter experiência com vendas?</summary><p>Não. O material foi organizado para orientar o MEI em tarefas práticas, começando pela apresentação do negócio e avançando para contato com clientes e empresas.</p></details>
+        <details><summary>Quanto tempo preciso por dia?</summary><p>A sugestão é reservar de 20 a 40 minutos por tarefa. Você pode adaptar o ritmo à sua rotina.</p></details>
+        <details><summary>Como vou receber o material?</summary><p>O produto é digital e disponibilizado em PDF. A entrega acontece após a confirmação do pagamento, conforme o fluxo da plataforma de compra.</p></details>
+        <details><summary>O kit garante que vou vender mais?</summary><p>Não há garantia de aumento de faturamento. O material oferece organização e sugestões práticas; os resultados dependem da aplicação, do mercado e das condições de cada negócio.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-brand">MEI DESCOMPLICADO</div>
+      <p>Material educativo e informativo. Não constitui consultoria contábil, jurídica ou tributária.<br>
+      Confira a legislação vigente e procure um contador para decisões específicas do seu caso.</p>
+      <span>© <span id="year"></span> MEI Descomplicado. Todos os direitos reservados.</span>
+    </div>
+  </footer>
+
+  <div class="sticky"><a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">QUERO MEU KIT DE VENDAS →</a></div>
+
+  <script>
+    // IMPORTANTE: substitua SEU_LINK_DE_CHECKOUT_AQUI pelo link real do checkout.
+    // O preço também deve ser atualizado nos pontos indicados antes de publicar.
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const checkoutUrl = 'SEU_LINK_DE_CHECKOUT_AQUI';
+    document.querySelectorAll('.checkout-link').forEach(link => {
+      link.href = checkoutUrl;
+      link.addEventListener('click', function(e) {
+        if (checkoutUrl === 'SEU_LINK_DE_CHECKOUT_AQUI') {
+          e.preventDefault();
+          alert('Configure o link do checkout no arquivo index.html antes de publicar a página.');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
