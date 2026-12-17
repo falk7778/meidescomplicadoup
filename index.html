@@ -150,7 +150,7 @@
             <li><span class="check">✓</span><span>Orientação para vender para empresas e montar propostas.</span></li>
             <li><span class="check">✓</span><span>Fórmula de preço mínimo e acompanhamento do faturamento.</span></li>
           </ul>
-          <a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">QUERO COMEÇAR A VENDER MAIS <span>→</span></a>
+          <a class="btn checkout-link" href="https://pay.lowify.com.br/checkout?product_id=RGdpIs">QUERO COMEÇAR A VENDER MAIS <span>→</span></a>
           <div class="safe">Acesso digital • Material em PDF • Comece no seu ritmo</div>
         </div>
       </div>
@@ -203,7 +203,7 @@
         <p>Kit de vendas em 7 dias • Material digital em PDF</p>
         <div class="price">R$ 27,90 <small>/ pagamento único</small></div>
         <p>Comece a organizar suas ações de venda hoje e avance uma tarefa de cada vez.</p>
-        <a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">SIM, QUERO MEU KIT AGORA →</a>
+        <a class="btn checkout-link" href="https://pay.lowify.com.br/checkout?product_id=RGdpIs">SIM, QUERO MEU KIT AGORA →</a>
         <div class="safe">MEI Descomplicado • Acesso digital após a confirmação do pagamento</div>
       </div>
     </div>
@@ -231,17 +231,17 @@
     </div>
   </footer>
 
-  <div class="sticky"><a class="btn checkout-link" href="SEU_LINK_DE_CHECKOUT_AQUI">QUERO MEU KIT DE VENDAS →</a></div>
+  <div class="sticky"><a class="btn checkout-link" href="https://pay.lowify.com.br/checkout?product_id=RGdpIs">QUERO MEU KIT DE VENDAS →</a></div>
 
   <script>
-    // IMPORTANTE: substitua SEU_LINK_DE_CHECKOUT_AQUI pelo link real do checkout.
+    // IMPORTANTE: substitua https://pay.lowify.com.br/checkout?product_id=RGdpIs pelo link real do checkout.
     // O preço também deve ser atualizado nos pontos indicados antes de publicar.
     document.getElementById('year').textContent = new Date().getFullYear();
-    const checkoutUrl = 'SEU_LINK_DE_CHECKOUT_AQUI';
+    const checkoutUrl = 'https://pay.lowify.com.br/checkout?product_id=RGdpIs';
     document.querySelectorAll('.checkout-link').forEach(link => {
       link.href = checkoutUrl;
       link.addEventListener('click', function(e) {
-        if (checkoutUrl === 'SEU_LINK_DE_CHECKOUT_AQUI') {
+        if (checkoutUrl === 'https://pay.lowify.com.br/checkout?product_id=RGdpIs') {
           e.preventDefault();
           alert('Configure o link do checkout no arquivo index.html antes de publicar a página.');
         }
