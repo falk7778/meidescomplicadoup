@@ -234,19 +234,8 @@
   <div class="sticky"><a class="btn checkout-link" href="https://pay.lowify.com.br/checkout?product_id=RGdpIs">QUERO MEU KIT DE VENDAS →</a></div>
 
   <script>
-    // IMPORTANTE: substitua https://pay.lowify.com.br/checkout?product_id=RGdpIs pelo link real do checkout.
-    // O preço também deve ser atualizado nos pontos indicados antes de publicar.
+    // Os links dos botões já apontam diretamente para o checkout da Lowify.
     document.getElementById('year').textContent = new Date().getFullYear();
-    const checkoutUrl = 'https://pay.lowify.com.br/checkout?product_id=RGdpIs';
-    document.querySelectorAll('.checkout-link').forEach(link => {
-      link.href = checkoutUrl;
-      link.addEventListener('click', function(e) {
-        if (checkoutUrl === 'https://pay.lowify.com.br/checkout?product_id=RGdpIs') {
-          e.preventDefault();
-          alert('Configure o link do checkout no arquivo index.html antes de publicar a página.');
-        }
-      });
-    });
   </script>
 </body>
 </html>
